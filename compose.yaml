@@ -1,0 +1,9 @@
+services:
+  checker:
+    image: python:3.13-slim
+    working_dir: /app
+    volumes:
+      - .:/app:ro
+    network_mode: none
+    entrypoint: ["python", "-B", "check.py"]
+    command: ["example/replace.json"]

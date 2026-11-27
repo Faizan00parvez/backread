@@ -1,0 +1,5 @@
+{
+  "baseline": ["{python}", "v1.py", "baseline"],
+  "write": ["{python}", "v2.py", "replace"],
+  "rollback_read": ["{python}", "v1.py", "read"]
+}
